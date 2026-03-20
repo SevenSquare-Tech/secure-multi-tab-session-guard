@@ -14,6 +14,7 @@ It helps developers: - Detect user inactivity - Sync session state
 across tabs - Handle auto logout scenarios - Improve application
 security
 
+[A Complete Guide to Prevent Duplicate Sessions Across Multiple Tabs in ReactJs.](https://www.sevensquaretech.com/prevent-duplicate-sessions-multiple-tabs-react/)
 ---
 
 🚀 Features
